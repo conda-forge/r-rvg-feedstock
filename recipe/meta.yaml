@@ -3,7 +3,7 @@
 
 package:
   name: r-rvg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5402796df3ec35de2752471637436be8ad26b49b9aff8691040f009955728de9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
